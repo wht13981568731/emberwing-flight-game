@@ -1,5 +1,9 @@
 # EMBERWING — Sunset Archipelago Courier
 
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/wht13981568731/emberwing-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/wht13981568731/emberwing-flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 A complete, original flight game for the make.fun **"Make the best flight game"** bounty
 (`best-flight-game-20261220-1200`). You are the mail pilot of the Lantern Isles: thread the
 golden lantern rings over a sunset archipelago, manage fuel and hull, dodge hot-air balloons,
